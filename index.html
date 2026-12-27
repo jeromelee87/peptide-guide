@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>热门肽证据图鉴</title>
-<meta name="description" content="30 种热门肽与相关分子：作用方式、批准状态、人体研究与资料来源。中英双语健康教育。 30 popular peptides: how they work, approval status, human research and sources.">
+<meta name="description" content="31 种热门肽与相关分子：作用方式、批准状态、人体研究与资料来源。中英双语健康教育。 31 popular peptides: how they work, approval status, human research and sources.">
 <meta name="robots" content="noindex">
 <meta property="og:title" content="热门肽证据图鉴 | Popular Peptides: The Evidence">
 <meta property="og:description" content="网上都很红，证据却差很远。Same hype, very different evidence.">
@@ -49,7 +49,7 @@ button,a{font:inherit;color:inherit}button{cursor:pointer;border:0;background:no
   <img id="hp" class="pic" alt=""><canvas id="hv" class="cv" aria-hidden="true"></canvas>
   <div class="in"><div>
     <h1 data-en="Same hype, very different evidence">网上都很红，证据却差很远</h1>
-    <p data-en="30 popular peptides and related molecules, one page each. See what the research says and which countries approved it, then hear from people who used it.">30 种热门肽与相关分子，每种一页。先看研究怎么说、哪些国家批准，再听用过的人怎么说。</p>
+    <p data-en="31 popular peptides and related molecules, one page each. See what the research says and which countries approved it, then hear from people who used it.">31 种热门肽与相关分子，每种一页。先看研究怎么说、哪些国家批准，再听用过的人怎么说。</p>
     <a id="go" href="#find" data-en="Start exploring">开始找</a>
   </div></div>
   <div id="now"><button id="pv" aria-label="上一个">←</button><a id="nl" href="#all"><b id="nn"></b><span id="nt"></span></a><button id="nx" aria-label="下一个">→</button></div>
@@ -60,7 +60,7 @@ button,a{font:inherit;color:inherit}button{cursor:pointer;border:0;background:no
 #bar3 .g{background:#8fe6c9}#bar3 .y{background:#ffd988}#bar3 .n{background:#ccd5ea}#bar3 [aria-pressed=false]{opacity:.35}
 #chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}#chips button{min-height:44px;padding:0 17px;border-radius:99px;background:#eaf0fb;font-size:15px}#chips [aria-pressed=true]{background:var(--blue);color:#fff}
 #cnt{color:var(--soft);font-size:15px}
-@media(max-width:600px){#bar3{flex-direction:column}#bar3 button{flex:none;width:calc(58% + var(--n)*3.1%)}}
+@media(max-width:600px){#bar3{flex-direction:column}#bar3 button{flex:none;width:calc(58% + var(--n)*2.9%)}}
 #list .th{color:var(--cul);font-size:14px;font-weight:500}#themes{margin-top:36px}
 #list ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:18px}
 #list li a{display:block;height:100%;border-radius:20px;overflow:hidden;background:#0a1730;color:#fff;text-decoration:none}
@@ -159,6 +159,7 @@ const SC={
 'ghk-cu'(p,H,t){add(()=>glow(...p(.62,.5),H*.3,'#f0a57c',.16+.12*S(t*1.4)));for(let q=0;q<2;q++)for(let i=0;i<9;i++){const v=(t*.07+i/9+q*.06)%1,y=q?.55+.055*S(v*9+1.6)+v*.12:.31+.05*S(v*9)+v*.18;ball(...p(.15+v*.55,y),H*(i%3?.0085:.012),i%3?'b':'c',S(v*Math.PI))}for(let i=0;i<7;i++){const k=S(t*1.3+i*1.9)**6;add(()=>glow(...p(.6+(i*.618%1)*.18,.3+(i*.37%1)*.42),H*.05,'#ffe0a0',k*.7))}},
 'bpc-157'(p,H,t){const c=p(.5,.5);add(()=>glow(...c,H*.2,'#f0a57c',.28+.2*S(t*2)));orbit(...c,H*.36,H*.1,16,t*.5,['b','c'],H);orbit(c[0],c[1]+H*.06,H*.28,H*.07,9,-t*.7,['b'],H)},
 'pt-141'(p,H,t){const c=p(.5,.46);add(()=>glow(...c,H*(.2+.03*S(t*2.4)),'#ef7d78',.5+.25*S(t*2.4)));ring(...c,H*.1,H*.5,t*.22,4,'#f3a08c')},
+'kisspeptin'(p,H,t){const f=v=>[.06+v*.86,.6-v*.33+S(v*T*1.1)*.12];for(let q=0;q<2;q++)for(let i=0;i<4;i++){const v=(t*.09+i/4+q*.12)%1,z=f(v);add(()=>glow(...p(z[0],q?1.02-z[1]:z[1]),H*.1,q?'#f0a57c':'#ffc24f',S(v*Math.PI)*.8))}const c=p(.5,.5);ring(...c,H*.05,H*.44,t*.22,4,'#ffc24f');add(()=>glow(...c,H*(.15+.03*S(t*2.2)),'#ffc24f',.4))},
 'dsip'(p,H,t){for(let k=0;k<4;k++)line(110,u=>{const q=p(.22+u*.58,.29+k*.014),e=S(u*Math.PI);return[q[0],q[1]+S(u*22-t*1.5+k*.5)*H*(.052-k*.009)*e]},k?'#58c8f5':'#d9f3ff',k?1.6:2.6,.8-k*.16);const m=p(.62,.18);add(()=>glow(...m,H*.14,'#ffc24f',.35+.15*S(t)));for(let i=0;i<14;i++){const q=p(.1+(i*.618)%.8,.06+(i*.37)%.3);ball(...q,H*.004,'b',S(t*.8+i*2)**2)}},
 'mots-c'(p,H,t){const c=p(.5,.55);add(()=>glow(...c,H*.28,'#f0a57c',.18+.14*S(t*1.8)));for(let q=0;q<3;q++){const v=(t*.09+q/3)%1,al=cl(v*6)*cl((1-v)*3);for(let i=0;i<8;i++){const z=p(.5+(q-1)*.16*(.4+v)+(i-3.5)*.013,.46-v*.42);ball(z[0],z[1]+S(t*2+i*.8)*H*.012,H*.0095,'b',al)}}},
 'epitalon'(p,H,t){[[.435,.2],[.563,.2],[.435,.82],[.565,.82]].forEach((q,i)=>{const c=p(...q);add(()=>glow(...c,H*(.12+.03*S(t*2+i)),'#ffc24f',.55+.3*S(t*2+i)))});orbit(...p(.5,.51),H*.4,H*.08,8,t*.5,['b','c','g','e'],H)},

@@ -126,3 +126,11 @@ DATA.unshift({id:'ghk-cu',n:'GHK-Cu 蓝铜胜肽',s:'GHK-Cu',th:'皮肤与头发
  no:['同一个人的白发、胡须和体毛，都没有明显变化。'],
  c:'对铜过敏的人不适合使用。护肤品请选已向马来西亚 NPRA 通报的，不要自行购买或注射“研究用”针剂。',
  r:[['40 人皱纹试验，2016','https://www.walshmedicalmedia.com/abstract/effects-of-ghkcu-on-mmp-and-timp-expression-collagen-and-elastin-production-and-facial-wrinkle-parameters-15237.html'],['激光术后研究，2006',P(16847171)],['头发研究整理，2026','https://perfecthairhealth.com/ghk-cu-for-hair-growth/'],['美国 FDA 安全风险清单','https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks'],['网友自述：Reddit r/Biohacking','https://www.reddit.com/r/Biohacking/']]});
+// 第 31 种：Kisspeptin，放在 PT-141 后面
+DATA.splice(DATA.findIndex(d=>d.id==='pt-141')+1,0,{id:'kisspeptin',n:'Kisspeptin',s:'Kisspeptin',th:'亲密与荷尔蒙',lamp:'y',ok:'没有国家批准；美国 FDA 2026 年 12 月提议不列入药房可调配名单',h:'按下生育荷尔蒙的第一个开关',
+ p:'人体自己会做的讯号，青春期和生育都少不了它。研究很热，但还没有变成药。',
+ w:[['最上游的开关','它叫醒大脑里的 GnRH 神经，再一路传到卵巢或睾丸。'],['也碰到情感区','脑部扫描显示，它会改变大脑处理性与吸引力的方式。'],['有长有短','常见的有 54 个和 10 个氨基酸两种。美国药房想调配的是短的，下面的病人研究用的是长的。']],
+ e:'荷尔蒙确实会动，疗效还在早期',nums:[['64 人','欲望低落的男女各 32 人，两项双盲试验：脑部反应有变化，但只看单次输注'],['45%','60 名试管婴儿高风险女性，每次植入的活产率；没有与常规针剂对照'],['24 → 2.5','停经女性连用两周后，黄体生成素的反应大幅变弱']],
+ ex:'也就是说，天天用可能越用越没反应。2026 年一项小研究改成每天只给 8 小时，7 名健康男性的荷尔蒙上升维持了 12 天。',
+ c:'备孕、月经不来或睾酮偏低，先看妇科、生殖科或内分泌科找原因。怀孕、有荷尔蒙相关癌症，或青春期的孩子，不要自行使用。',
+ r:[['女性欲望低落试验，2022',D('10.1001/jamanetworkopen.2022.36131')],['男性欲望低落试验，2023',D('10.1001/jamanetworkopen.2022.54313')],['试管婴儿试验，2015',D('10.1210/jc.2015-2332')],['连用两周反应变弱，2009',D('10.1210/jc.2009-0406')],['健康男性 12 天研究，2026',D('10.1093/ejendo/lvag134')],['美国 FDA 提议不列入，2026','https://public-inspection.federalregister.gov/2026-25439.pdf'],['FDA 顾问委员会 0 比 11 反对，2024','https://www.fda.gov/media/185412/download']],say:[],no:[]});
